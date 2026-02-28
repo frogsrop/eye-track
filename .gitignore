@@ -1,0 +1,21 @@
+# Build artifacts
+build/
+dist/
+*.spec
+
+# Models & weights (too large for git)
+L2CS-Net/
+face_landmarker.task
+gaze-tracking-pipeline/
+
+# Runtime / generated
+calibration.npz
+gaze_pos.json
+heatmap_overlay.log
+debug_screen.png
+debug_stats.json
+__pycache__/
+*.pyc
+
+# IDE / tools
+.claude/
